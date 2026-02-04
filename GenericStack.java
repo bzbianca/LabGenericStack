@@ -15,7 +15,7 @@ public class GenericStack<E> {
      * Hint: Add the element to the end of the list (top of stack).
      */
     public void push(E element) {
-        System.out.println("TODO: push() not implemented yet");
+        list.add(element);
     }
     
     /**
@@ -24,8 +24,8 @@ public class GenericStack<E> {
      * Return type is E.
      */
     public E pop() {
-        System.out.println("TODO: pop() not implemented yet");
-        return null;
+        int lastIndex = list.size() - 1;
+        return list.remove(lastIndex);
     }
     
     /**
@@ -34,8 +34,7 @@ public class GenericStack<E> {
      * Return type is E.
      */
     public E peek() {
-        System.out.println("TODO: peek() not implemented yet");
-        return null;
+        return list.getLast();
     }
     
     /**
@@ -43,8 +42,7 @@ public class GenericStack<E> {
      * Hint: Return the number of elements in the stack.
      */
     public int getSize() {
-        System.out.println("TODO: getSize() not implemented yet");
-        return 0;
+        return list.size();
     }
     
     /**
@@ -52,8 +50,7 @@ public class GenericStack<E> {
      * Hint: Return true if the stack is empty.
      */
     public boolean isEmpty() {
-        System.out.println("TODO: isEmpty() not implemented yet");
-        return false;
+        return !list.isEmpty();
     }
     
     @Override
